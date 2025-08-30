@@ -1,0 +1,22 @@
+{
+  "generator": "genesis2",
+  "version": "2.0.0",
+  "projectName": "brave-sunset",
+  "projectId": 3,
+  "genId": 3,
+  "domain": "rathnas.com",
+  "sld": "rathnas",
+  "tld": "com",
+  "owner": "rathnasrf",
+  "repo": "brave-sunset",
+  "generatedAt": "2025-08-30T08:30:49.365Z",
+  "generatedBy": "genesis2-api",
+  "modules": [
+  ],
+  "metadata": {
+    "version": "1.0.0",
+    "license": "MIT",
+    "tags": [
+    ]
+  }
+}
